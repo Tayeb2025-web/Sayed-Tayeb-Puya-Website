@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: antiquewhite;
+}
+.container {
+ text-align: center;
+}
+
+#zero {
+    font-size: 100px;
+    
+}
+
+.btn {
+   
+    padding: 8px;
+    background-color: rgb(47, 72, 214);
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: rgb(122, 122, 234);
+}
